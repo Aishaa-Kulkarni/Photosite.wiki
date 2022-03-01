@@ -13,24 +13,16 @@ Following URLs are created:
 
 localhost:3000/user/index - This page displays all the users
 localhost:3000/photo/id - This page navigates and displays the photos of the selected user and along with the comments
-The below link is displaying the screenshots of the output of the application https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
+The below link is displaying the screenshots of the output of the application https://github.com/Aishaa-Kulkarni/Photosite/wiki/Ruby-on-Rails-application
 
-The YouTube URL for this is https://youtu.be/RXTtnOD30cY
+The YouTube URL for this is https://www.youtube.com/watch?v=2fDbZ8XC9O8
 
-Link for creating Docker locally: https://github.com/Jahnavi-KS/PhotoSite/wiki/Creating-docker-locally
+Link for creating Docker locally: https://github.com/Aishaa-Kulkarni/Photosite/wiki/Creating-Docker-Locally
 
-The YouTube URL for this is https://youtu.be/xq9_GnFYl60
+The YouTube URL for this is https://www.youtube.com/watch?v=i6khn74hV-o&ab_channel=AishwaryaKulkarni
 
-LINK that shows the creation of the EC2 configured instance: https://github.com/Jahnavi-KS/PhotoSite/wiki/EC2-Instance-Creation
+LINK that shows the creation of the EC2 configured instance: https://github.com/Aishaa-Kulkarni/Photosite/wiki/EC2-Instance-Creation
 
-The YouTube URL for this is: I have created two videos one till the EC2 instance creation and the next till I host the IPv4 address of the instance on the browser.
+Hosting photos on S3 bucket link: https://github.com/Aishaa-Kulkarni/Photosite/wiki/Hosting-Photos-on-S3
 
-Part 1: https://youtu.be/MQEq1Mjaay0
-
-Part 2: https://youtu.be/EtkqyvdMVik
-
-Hosting photos on S3 bucket link: https://github.com/Jahnavi-KS/PhotoSite/wiki/Hosting-Photos-on-S3
-
-The YouTube URL for this is :
-
-https://youtu.be/2Qz0GSSF5Hw
+The YouTube URL for this is : https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
