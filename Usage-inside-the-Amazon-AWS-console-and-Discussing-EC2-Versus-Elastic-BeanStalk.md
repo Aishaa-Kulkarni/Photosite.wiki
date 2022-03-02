@@ -1,6 +1,8 @@
 Usage inside the Amazon AWS console: The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk Read, Network packets etc.
 
-Discussing EC2 Versus Elastic BeanStalk
+![image](https://user-images.githubusercontent.com/59741294/156298408-1db92714-ca25-4004-9244-f278499cb72e.png)
+
+<b>Discussing EC2 Versus Elastic BeanStalk</b>
 
 AWS EC2:
 • EC2 is a service of Amazon which helps you to create and launch servers in the Amazon cloud.
