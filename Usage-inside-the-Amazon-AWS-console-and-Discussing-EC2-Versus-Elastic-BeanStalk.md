@@ -4,7 +4,7 @@ Usage inside the Amazon AWS console: The below graphs show the CPU utilization o
 
 <b>Discussing EC2 Versus Elastic BeanStalk</b>
 
-AWS EC2:
+<b>AWS EC2:</b>
 
 • EC2 is a service of Amazon which helps you to create and launch servers in the Amazon cloud.
 
