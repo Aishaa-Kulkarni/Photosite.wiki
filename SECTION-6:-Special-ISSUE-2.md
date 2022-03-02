@@ -1,4 +1,4 @@
-Solution for Issue 2: what happens when you reboot an instance and what can you do?"
+<b>Solution for Issue 2: what happens when you reboot an instance and what can you do?"</b>
 
 When we reboot an instance, the IP address changes. To create an Elastic IP.
 
