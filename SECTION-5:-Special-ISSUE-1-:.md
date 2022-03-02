@@ -11,6 +11,13 @@ We can use the AWS Command Line Interface (AWS CLI) to run a VM Import/Export jo
 
 ![image](https://user-images.githubusercontent.com/59741294/156297191-e6cb1c29-8393-42c8-9bd7-417d234c6e72.png)
 
-![image](https://user-images.githubusercontent.com/59741294/156297237-5f0913b3-8528-4a8f-a940-8391cde6a1ee.png)
+![image](https://user-images.githubusercontent.com/59741294/156297503-c4c0db7d-544c-4989-b5af-54285bbdc478.png)
+
+![image](https://user-images.githubusercontent.com/59741294/156297541-225e0d49-4acc-4b1d-ad21-da514560299e.png)
+
+![image](https://user-images.githubusercontent.com/59741294/156297574-32594f81-870e-4ff3-841a-2516d33c1616.png)
+
+
+
 
 
