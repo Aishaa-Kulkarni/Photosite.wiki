@@ -8,4 +8,4 @@ show setup of EC2 instance with PhotoSite files on S3 https://github.com/Aishaa-
 
 YouTube Link: https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
 
-I havw shown AWS console where deploy EC2 instance in the video itself
+I have shown AWS console where deploy EC2 instance in the video itself
