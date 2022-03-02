@@ -15,6 +15,7 @@ AWS EC2:
 • We pay for the time and for what we have used.
 
 <b>AWS Elastic Beanstalk:</b>
+
 • A Beanstalk infrastructure contains EC2 instances, databases, security and scaling groups and many more AWS components.
 
 • It is beneficial for the purpose of deploying elastic cloud applications.
