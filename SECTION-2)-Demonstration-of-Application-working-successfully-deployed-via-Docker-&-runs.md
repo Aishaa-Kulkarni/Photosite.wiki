@@ -6,8 +6,10 @@ YouTube Link for that :
 
 https://www.youtube.com/watch?v=i6khn74hV-o&ab_channel=AishwaryaKulkarni
 
-Photosite Application EC2:
+Screenshots of Photosite Application EC2: https://github.com/Aishaa-Kulkarni/Photosite/wiki/EC2-Instance-Creation
 
-YouTube link for that: I have created two videos for this
+YouTube URL: https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
 
-https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
+Showing the usage inside the Amazon AWS console:
+
+https://github.com/Aishaa-Kulkarni/Photosite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
