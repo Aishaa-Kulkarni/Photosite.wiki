@@ -1,5 +1,7 @@
 YouTube URL: https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
 
+The project deployed on AWS URL: http://44.199.113.63:3000/user/index
+
 ![image](https://user-images.githubusercontent.com/59741294/156294878-65fa8647-df0c-4281-9be6-c48debf6075d.png)
 
 ![image](https://user-images.githubusercontent.com/59741294/156294957-1cd67819-10f0-48dd-98c7-1e13505f6688.png)
