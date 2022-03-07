@@ -1,3 +1,5 @@
+The project deployed on AWS URL: http://44.199.113.63:3000/user/index
+
 URL showing Deploying photosite as a docker container:
 
 https://github.com/Aishaa-Kulkarni/Photosite/wiki/Creating-Docker-Locally
