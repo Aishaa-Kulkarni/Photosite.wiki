@@ -1,5 +1,7 @@
 YouTube link : https://www.youtube.com/watch?v=SWxN1NlK_bc&ab_channel=AishwaryaKulkarni
 
+The project deployed on AWS URL: http://44.199.113.63:3000/user/index
+
 Login to the aws console and select EC2 from the services. Click on launch instance.
 ![image](https://user-images.githubusercontent.com/59741294/156292308-d9856d4a-446a-42eb-be3e-19f1bf09e257.png)
 
