@@ -2,6 +2,8 @@ Youtube link : https://www.youtube.com/watch?v=2fDbZ8XC9O8
 
 URL: 127.0.0.1:3000/user/index
 
+The project deployed on AWS URL: http://44.199.113.63:3000/user/index
+
 Project Structure(folders):
 ![image](https://user-images.githubusercontent.com/59741294/156295595-ed5b8677-b574-4c20-8ba2-5441052577fa.png)
 
